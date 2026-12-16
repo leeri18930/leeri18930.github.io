@@ -1,0 +1,24 @@
+Dictionnaire CFDICT adapte pour Shanhai Mandarin
+=================================================
+Oeuvre d'origine : CFDICT, dictionnaire chinois-francais,
+Chine Informations, David Houstin et contributeurs,
+chine.in/mandarin/dictionnaire/CFDICT/ , version du 14/12/2024.
+
+Licence : Creative Commons Attribution - Partage dans les Memes Conditions
+3.0 (CC BY-SA 3.0) - https://creativecommons.org/licenses/by-sa/3.0/
+Le texte legal complet est a l'adresse ci-dessus. Vous pouvez partager et
+adapter ces donnees, y compris commercialement, a condition de crediter les
+auteurs ci-dessus, d'indiquer les changements, et de redistribuer vos
+adaptations sous la meme licence.
+
+Changements apportes dans cfdict_adapte_shanhai.json (56 296 entrees :
+simplifie, traditionnel, pinyin, francais) :
+- adaptation du format (JSON) et du pinyin ;
+- graphie de 是 ;
+- reparation d'encodage de 97 entrees en 2026 (55 mojibake, 42 controles C1,
+  dont le pinyin de 九九表), sans retrait ni deplacement d'entree ;
+  detail entree par entree dans cfdict_reparations_encodage_2026.csv.
+
+Cette licence ne couvre que les donnees CFDICT adaptees, pas le reste de
+l'application (cours, voix Kokoro Apache-2.0, listes HSK MIT, carte Natural
+Earth domaine public, visuel original).
